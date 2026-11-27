@@ -15,6 +15,12 @@ class Solution:
             char_freq[char] -= 1
         
         return True
+    
+    def isAnagramBySort(self, s: str, t: str) -> bool:
+        if len(s) != len(t):
+            return False
+        return sorted(s) == sorted(t)
 
 answer = Solution()
 print(answer.isAnagram(s="anagram", t="nagaram"))
+print(answer.isAnagramBySort(s="anagram", t="nagaram"))
